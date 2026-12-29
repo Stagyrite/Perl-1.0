@@ -108,14 +108,14 @@ Version: 0.(9)
 [Ag+](#not-my-code "Agnosticism: Being agnostic, I realised that I can no longer be undecided in this matter.")
 [A++](#not-my-code "Atheism: Inspired by what's now, I switched my beliefs to atheism.")
 [NA++](#not-my-code "New Atheism: I'd call myself a new atheist.")
-[S---(+++)](#not-my-code "Ranging from &quot;Polytheistic pantheist in Poland or, as I call it, Corpus Satanæ.&quot; to &quot;When it comes to choosing a religion for atheists, I'd choose atheistic Satanism.&quot;")
+[S---(+++)>*](#not-my-code "Ranging from &quot;Polytheistic pantheist in Poland or, as I call it, Corpus Satanæ.&quot; to &quot;When it comes to choosing a religion for atheists, I'd choose atheistic Satanism.&quot;. But one day I will say: Atheological Asgardian Satanist")
 [N++](#not-my-code "N++ I'm a naturalist, and I even got registered as a bright.")  
 [J\*](#not-my-code "Java Programmer Stage: Wizard")
 [Py+++>*](#not-my-code "Python Programmer Stage: Hacker. But one day I will say: Wizard")
 [R++>+++](#not-my-code "Ruby Programmer Stage: Adept. But one day I will say: Hacker")
 [P++>++++](#not-my-code "Perl Programmer Stage: Adept. But one day I will say: Guru")
 [JS+++](#not-my-code "JavaScript Programmer Stage: Adept. But one day I will say: Hacker")  
-——END NOT ME CODE BLOCK——
+——END NOT MY CODE BLOCK——
 
 ---
 
